@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Standard NetBeans Ant stub. NetBeans generates nbproject/build-impl.xml itself when the project is opened. -->
+<project name="LHM_A2" default="default" basedir=".">
+    <description>Builds, tests, and runs the project LHM_A2.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
